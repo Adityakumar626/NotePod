@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Environment Variables (CRITICAL)
+.env
+
+# Build files
+dist/
+build/
+
+# Debug logs
+logs/
+*.log
